@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Dhruv Alert",
+  "version": "1.1",
+  "description": "Plays an alert sound when Dhruv Rathee YouTube videos are opened",
+  "author": "Your Name",
+  "icons": {
+    "16": "icons/goat16x16.jpg",
+    "48": "icons/goat48x48.jpg",
+    "128": "icons/goat128x128.jpg"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["dhruv_sound.mp3"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "permissions": []
+}
+  
